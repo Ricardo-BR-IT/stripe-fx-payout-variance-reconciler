@@ -1,0 +1,28 @@
+{
+  "slug": "stripe-fx-payout-variance-reconciler",
+  "name": "Stripe FX Payout Variance Reconciler",
+  "platform": "stripe",
+  "niche": "Stripe App Marketplace • Cross-Border Settlement & FX Reconciliation",
+  "pitch_summary": "Automates multi-currency payout reconciliation by matching Stripe balance transactions against bank deposits, calculating exact FX conversion variances, intermediary banking fees, and automatic general ledger journal entries.",
+  "price_display": "$149/mo",
+  "actions": [
+    "reconcile_payout_fx",
+    "calculate_fx_variance_fee",
+    "generate_ledger_journal_entry"
+  ],
+  "sample_payload": {
+    "payout_id": "po_1Nxxxxxxxxxxxxxx",
+    "destination_currency": "BRL",
+    "source_currency": "USD",
+    "exchange_rate_applied": 4.9825,
+    "market_mid_rate": 5.011,
+    "fee_amount_cents": 1450,
+    "auto_adjust_ledger": true
+  },
+  "scopes": [
+    "read_write",
+    "balances:read",
+    "payouts:read"
+  ],
+  "payment_url": "https://buy.stripe.com/aFadRb8g99Ki9Sk9sf9MZ1E"
+}
